@@ -19,5 +19,7 @@ Preprocesamiento y análisis exploratorio del Dataset de vinos, trabajando con l
 
 ## 📫 Contacto
 **Email:** francesviole@gmail.com
+
 **[Perfil de Kaggle](https://www.kaggle.com/violefrancescangeli)**
+
 **[Mi LinkedIn](https://www.linkedin.com/in/violeta-francescangeli-b18851428/)**
