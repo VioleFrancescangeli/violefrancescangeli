@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hola! Soy Violeta Francescangeli 👋
 
-<!--
-**VioleFrancescangeli/violefrancescangeli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🌿Estudiante de ciencia de datos
+Soy estudiante de Ciencia de Datos. Me interesa el análisis exploratorio, procesamiento y visualizacion y estoy enfocada en adquirir experiencia práctica y seguir desarrollando mis habilidades técnicas.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Habilidades y Herramientas
+
+- Python (Pandas, NumPy, Seaborn, Matplotlib)
+- SQL
+- Power BI
+- Jupyter Notebook · VS Code · GitHub
+
+
+## 📂 Proyectos
+### 🍷EDA y preprocesamiento – Dataset de vinos  
+Preprocesamiento y análisis exploratorio del Dataset de vinos, trabajando con limpieza de datos, visualización y detección de patrones. El proyecto combina Python (Pandas, NumPy, Seaborn, Matplotlib) y técnicas de EDA para transformar datos crudos en *insights* claros y accionables.
+
+
+## 📫 Contacto
+**Email:** francesviole@gmail.com
+**Kaggle:** [Perfil de Kaggle](https://www.kaggle.com/violefrancescangeli)
+**LinkedIn:**[Mi LinkedIn](https://www.linkedin.com/in/violeta-francescangeli-b18851428/)
